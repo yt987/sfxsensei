@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+.venv*/
+.env
+.env.*
+dist/
+build/
+.cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App data
+app/data/*.pkl
+app/data/*.npz
+app/data/user_submissions.jsonl
+
+# Streamlit
+.streamlit/
